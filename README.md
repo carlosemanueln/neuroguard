@@ -2,11 +2,6 @@
 
 > Dashboard de segurança para a **Indústria 4.0** — monitoramento do estado cognitivo de operadores de maquinário pesado, com alerta de fadiga mental e microssono **antes** que acidentes aconteçam.
 
-![status](https://img.shields.io/badge/status-em%20desenvolvimento-yellow)
-![backend](https://img.shields.io/badge/backend-C%23%20%2F%20.NET%208-512BD4)
-![frontend](https://img.shields.io/badge/frontend-Angular-DD0031)
-![licença](https://img.shields.io/badge/licença-MIT-green)
-
 ---
 
 ## 📌 Visão Geral
