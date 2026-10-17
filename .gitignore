@@ -1,0 +1,37 @@
+# ───────────── .NET / C# ─────────────
+bin/
+obj/
+out/
+*.user
+*.suo
+*.userprefs
+.vs/
+project.lock.json
+artifacts/
+appsettings.*.local.json
+
+# ───────────── Node / Angular ─────────────
+node_modules/
+dist/
+.angular/
+npm-debug.log*
+yarn-error.log*
+*.tsbuildinfo
+
+# ───────────── Dados EEG (grandes) ─────────────
+# Evita versionar datasets pesados de EEG; versionar apenas amostras pequenas em /docs se necessário.
+*.edf
+data/*.csv
+!data/sample_*.csv
+
+# ───────────── Ambiente / IDE ─────────────
+.env
+.env.local
+*.log
+.DS_Store
+Thumbs.db
+.idea/
+
+# ───────────── Build / Coverage ─────────────
+coverage/
+TestResults/
