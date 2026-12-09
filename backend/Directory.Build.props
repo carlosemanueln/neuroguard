@@ -1,0 +1,15 @@
+<Project>
+  <!--
+    Configuracoes compartilhadas por TODOS os projetos do back-end.
+    O MSBuild le este arquivo automaticamente.
+  -->
+  <PropertyGroup>
+    <!-- Referencias nulas viram avisos do compilador: evita NullReferenceException. -->
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <!-- Qualquer aviso quebra o build: o codigo nao acumula "sujeira". -->
+    <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+    <!-- Cultura invariavel: numeros sempre com ponto decimal, em qualquer PC. -->
+    <InvariantGlobalization>true</InvariantGlobalization>
+  </PropertyGroup>
+</Project>

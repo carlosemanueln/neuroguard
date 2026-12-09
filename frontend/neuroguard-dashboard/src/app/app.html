@@ -1,0 +1,73 @@
+<header class="app-header">
+  <div>
+    <h1>NeuroGuard</h1>
+    <p>Análise espectral de EEG para classificação de estágios do sono</p>
+  </div>
+</header>
+
+@if (store.error(); as message) {
+  <div class="banner" role="alert">{{ message }}</div>
+}
+
+<main class="layout">
+  <aside aria-label="Controle de sessões">
+    <app-session-panel />
+  </aside>
+
+  <div class="content">
+    @if (store.selected(); as session) {
+      <div class="session-title">
+        <h2>Sessão #{{ session.id }} · {{ session.recordingCode }}</h2>
+        <span class="chip" [attr.data-status]="session.status">{{ statusLabel(session.status) }}</span>
+        <span class="muted">{{ session.processedEpochs }} de {{ session.totalEpochs }} épocas · velocidade {{ session.speedFactor }}×</span>
+      </div>
+
+      @if (session.error) {
+        <div class="banner" role="alert">A sessão falhou: {{ session.error }}</div>
+      }
+
+      <div class="grid">
+        <app-stage-card [epoch]="store.latestEpoch()" />
+
+        <app-panel title="Bandas de frequência" hint="Quanto da energia do sinal está em cada banda (época mais recente).">
+          <div class="chart short">
+            <app-chart-view
+              [config]="bandConfig()"
+              ariaLabel="Gráfico de barras com a energia relativa das bandas Delta, Theta, Alfa, Sigma e Beta"
+            />
+          </div>
+        </app-panel>
+
+        <app-panel class="wide" title="Sinal de EEG" hint="Os 30 segundos da época mais recente.">
+          <div class="chart">
+            <app-chart-view [config]="signalConfig()" ariaLabel="Gráfico do sinal de EEG da época mais recente" />
+          </div>
+        </app-panel>
+
+        <app-panel
+          class="wide"
+          title="Hipnograma"
+          hint="Estágio do sono ao longo do tempo: especialista (linha preta) e sistema (linha vermelha tracejada)."
+        >
+          <div class="chart">
+            <app-chart-view
+              [config]="hypnogramConfig()"
+              ariaLabel="Hipnograma comparando o estágio do sono marcado pelo especialista e o previsto pelo sistema"
+            />
+          </div>
+        </app-panel>
+
+        <app-summary-panel class="wide" [report]="store.summary()" />
+      </div>
+    } @else {
+      <div class="welcome">
+        <h2>Bem-vindo ao NeuroGuard</h2>
+        <p>
+          Escolha uma gravação no painel ao lado e inicie o monitoramento. O sistema analisa o sinal em blocos de
+          30 segundos, calcula a energia em cada banda de frequência (FFT), classifica o estágio do sono e compara
+          com o que o especialista marcou.
+        </p>
+      </div>
+    }
+  </div>
+</main>

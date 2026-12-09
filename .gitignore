@@ -19,10 +19,11 @@ yarn-error.log*
 *.tsbuildinfo
 
 # ───────────── Dados EEG (grandes) ─────────────
-# Evita versionar datasets pesados de EEG; versionar apenas amostras pequenas em /docs se necessário.
+# Os dados brutos e processados são grandes e podem ser baixados/gerados de novo
+# (veja data/README.md). Só o script de preparação é versionado.
 *.edf
-data/*.csv
-!data/sample_*.csv
+data/raw/
+data/processed/
 
 # ───────────── Ambiente / IDE ─────────────
 .env
@@ -31,6 +32,10 @@ data/*.csv
 .DS_Store
 Thumbs.db
 .idea/
+# Configuração local do VS Code (tem caminhos específicos deste computador).
+/.vscode/
+# Arquivos temporários do Word/Office (criados enquanto um documento está aberto).
+~$*
 
 # ───────────── Build / Coverage ─────────────
 coverage/

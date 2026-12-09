@@ -1,0 +1,40 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "NeuroGuard.Core", "NeuroGuard.Core\NeuroGuard.Core.csproj", "{928EC758-8D6D-4D38-8939-5BBA669DFE08}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "NeuroGuard.Tests", "NeuroGuard.Tests\NeuroGuard.Tests.csproj", "{E9432BEF-D127-4592-94EA-B720544567BE}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "NeuroGuard.Tools", "NeuroGuard.Tools\NeuroGuard.Tools.csproj", "{903A3323-6D5F-4279-BE86-46180B873FFE}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "NeuroGuard.Api", "NeuroGuard.Api\NeuroGuard.Api.csproj", "{C1279134-E41B-41ED-8CC3-3AE20F29E0AB}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{928EC758-8D6D-4D38-8939-5BBA669DFE08}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{928EC758-8D6D-4D38-8939-5BBA669DFE08}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{928EC758-8D6D-4D38-8939-5BBA669DFE08}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{928EC758-8D6D-4D38-8939-5BBA669DFE08}.Release|Any CPU.Build.0 = Release|Any CPU
+		{E9432BEF-D127-4592-94EA-B720544567BE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E9432BEF-D127-4592-94EA-B720544567BE}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E9432BEF-D127-4592-94EA-B720544567BE}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E9432BEF-D127-4592-94EA-B720544567BE}.Release|Any CPU.Build.0 = Release|Any CPU
+		{903A3323-6D5F-4279-BE86-46180B873FFE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{903A3323-6D5F-4279-BE86-46180B873FFE}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{903A3323-6D5F-4279-BE86-46180B873FFE}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{903A3323-6D5F-4279-BE86-46180B873FFE}.Release|Any CPU.Build.0 = Release|Any CPU
+		{C1279134-E41B-41ED-8CC3-3AE20F29E0AB}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C1279134-E41B-41ED-8CC3-3AE20F29E0AB}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C1279134-E41B-41ED-8CC3-3AE20F29E0AB}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C1279134-E41B-41ED-8CC3-3AE20F29E0AB}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
