@@ -12,16 +12,16 @@ Os estágios seguem o padrão AASM: **W** (vigília), **N1** (sono muito leve), 
 ## 2. Visão geral
 
 ```
-data/prepare_dataset.py                 backend                                              frontend
-┌────────────────────────┐   ┌──────────────────────────────────────────────────┐   ┌──────────────────┐
-│ EDF (PhysioNet)        │   │ NeuroGuard.Api                                   │   │ Painel Angular   │
-│   ↓ Python (MNE)       │   │  SessionRunner ─► SpectralAnalyzer ─► LdaClassifier│  │                  │
-│ CSV: sinal + estágios  │──►│       │            (NeuroGuard.Core)               │  │ consulta a cada  │
-│ (100 Hz, AASM)         │   │       ▼                                          │   │ 1 s              │
-└────────────────────────┘   │  PostgreSQL ◄── Entity Framework                 │   │                  │
-                             │       ▲                                          │   │                  │
-                             │  Controllers REST ───────── JSON ────────────────┼──►│                  │
-                             └──────────────────────────────────────────────────┘   └──────────────────┘
+data/prepare_dataset.py      backend                                                    frontend
+┌────────────────────────┐   ┌──────────────────────────────────────────────────────┐   ┌──────────────────┐
+│ EDF (PhysioNet)        │   │ NeuroGuard.Api                                       │   │ Painel Angular   │
+│   ↓ Python (MNE)       │   │  SessionRunner ─► SpectralAnalyzer ─► LdaClassifier  │   │                  │
+│ CSV: sinal + estágios  │──►│       │        (NeuroGuard.Core)                     │   │ consulta a cada  │
+│ (100 Hz, AASM)         │   │       ▼                                              │   │ 1 s              │
+└────────────────────────┘   │  PostgreSQL ◄── Entity Framework                     │   │                  │
+                             │       ▲                                              │   │                  │
+                             │  Controllers REST ───────── JSON ────────────────────│──►│                  │
+                             └──────────────────────────────────────────────────────┘   └──────────────────┘
 ```
 
 ## 3. Componentes

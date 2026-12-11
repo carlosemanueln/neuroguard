@@ -101,7 +101,7 @@ Pré-requisitos: **.NET 8 SDK**, **PostgreSQL 17**, **Node.js** LTS e **Python 3
 
 ## 🚦 Status do Projeto
 
-- [x] Dados: 15 gravações baixadas, verificadas e preparadas
+- [x] Dados: 11 gravações baixadas, verificadas e preparadas
 - [x] FFT, bandas de frequência e classificador LDA
 - [x] Avaliação com conjunto de desenvolvimento, conjunto de teste e conjunto externo
 - [x] API REST, simulador de fluxo e banco relacional (PostgreSQL)

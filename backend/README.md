@@ -9,7 +9,7 @@ Uma API REST entrega tudo ao painel Angular (veja [`../frontend/`](../frontend/R
 ```
 backend/
 ├── NeuroGuard.sln          Solução: reúne os quatro projetos
-├── global.json             Fixa o SDK do .NET 8
+├── global.json             Pede o SDK do .NET 8 (aceita versões mais novas)
 ├── Directory.Build.props   Regras de compilação comuns (qualquer aviso quebra o build)
 │
 ├── NeuroGuard.Core/        Biblioteca com a ciência e as regras (sem web, sem banco)
@@ -63,7 +63,7 @@ Apagar uma sessão apaga os seus resultados (cascata). Uma gravação que já te
 
 ### Pré-requisitos
 
-- **.NET 8 SDK**. O `global.json` exige o SDK 8; só o .NET 10 não serve.
+- **.NET 8 SDK**. Ele inclui o runtime do ASP.NET Core 8, de que a API precisa para rodar. Com só o .NET 10 instalado, o projeto compila, mas a API não inicia.
 - **PostgreSQL 17**, em execução na porta 5432.
 - **Dados preparados** em `data/processed`. Veja [`../data/README.md`](../data/README.md): `pip install -r data/requirements.txt` e depois `python data/prepare_dataset.py`.
 
@@ -151,7 +151,7 @@ com o modelo já definitivo. Os relatórios gerados ficam em [`../docs/results/`
 
 ## Problemas comuns
 
-- **"A compatible .NET SDK was not found"**: o terminal está usando outro SDK. Instale o .NET 8 SDK e abra um terminal novo.
+- **"You must install or update .NET to run this application"** (pedindo `Microsoft.AspNetCore.App` 8.0): falta o runtime do ASP.NET Core 8. Instale o .NET 8 SDK e abra um terminal novo.
 - **Erro de conexão ao iniciar a API**: confira se o serviço do PostgreSQL está em execução e se a senha dos *user secrets* está certa.
 - **"Manifesto não encontrado"**: os dados ainda não foram preparados. Rode `python data/prepare_dataset.py`.
 - **Porta 5077 em uso**: já existe uma API rodando. Feche o outro terminal.
