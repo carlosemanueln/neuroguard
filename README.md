@@ -119,6 +119,17 @@ Pré-requisitos: **.NET 8 SDK**, **PostgreSQL 17**, **Node.js** LTS e **Python 3
 
 Projeto desenvolvido para a disciplina de **Projeto em Engenharia da Computação** (Universidade do Vale do Paraíba, UNIVAP).
 
+- **Autor:** Carlos Emanuel do Nascimento Barreto
+- **Artigo:** [`docs/artigo/`](docs/artigo/)
+
+## 🔗 Repositório
+
+https://github.com/carlosemanueln/neuroguard
+
+```
+git clone https://github.com/carlosemanueln/neuroguard.git
+```
+
 ## 📄 Licença
 
 Distribuído sob a licença MIT. Veja [`LICENSE`](LICENSE) para mais detalhes.
